@@ -1,8 +1,8 @@
 import subprocess
 
-video = "w-9tTQZm1Zk.mp4"
-start = "00:00:10"
-seconds = "30"
+video = input("Video name (like movie.mp4): ")
+start = input("Start time (like 00:00:10): ")
+seconds = input("How many seconds? ")
 
 look = (
     "split[a][b];"
